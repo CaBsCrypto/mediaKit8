@@ -33,16 +33,17 @@ export default function Hero() {
             </motion.p>
 
             {/* Interactive Power Button CTA */}
-            <motion.button
+            <motion.a
+                href="#services"
                 whileHover={{ scale: 1.05, boxShadow: "0 0 30px var(--color-neon-blue)" }}
                 whileTap={{ scale: 0.95 }}
-                className="group relative px-8 py-4 bg-transparent border-2 border-neon-blue text-neon-blue font-bold rounded-none uppercase tracking-widest overflow-hidden transition-all duration-300 hover:bg-neon-blue hover:text-black"
+                className="group relative px-8 py-4 bg-transparent border-2 border-neon-blue text-neon-blue font-bold rounded-none uppercase tracking-widest overflow-hidden transition-all duration-300 hover:bg-neon-blue hover:text-black cursor-pointer inline-flex items-center gap-2"
             >
                 <span className="relative z-10 flex items-center gap-2">
                     INITIATE PROTOCOL <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </span>
                 <div className="absolute inset-0 bg-neon-blue opacity-0 group-hover:opacity-100 blur-sm transition-opacity duration-300" />
-            </motion.button>
+            </motion.a>
 
             {/* Scroll Indicator */}
             <motion.div
