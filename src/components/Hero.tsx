@@ -7,12 +7,25 @@ export default function Hero() {
     return (
         <section className="relative min-h-screen flex flex-col items-center justify-center text-center px-4 z-10">
 
+            {/* Brand Logo - Fixed Top Left */}
+            <motion.div
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.8 }}
+                className="absolute top-6 left-6 md:top-10 md:left-10 z-50 mix-blend-difference"
+            >
+                <span className="font-black text-2xl md:text-3xl tracking-tighter text-white">
+                    UmBrA
+                    <span className="text-neon-blue">.</span>
+                </span>
+            </motion.div>
+
             {/* Glitch/Neon Title */}
             <motion.h1
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
-                className="text-5xl md:text-7xl font-bold tracking-tighter mb-6 relative group"
+                className="text-5xl md:text-7xl font-bold tracking-tighter mb-6 relative group flex flex-col items-center"
             >
                 <span className="relative z-10 bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">
                     ACCELERATING
@@ -27,9 +40,9 @@ export default function Hero() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4, duration: 0.8 }}
-                className="text-gray-400 text-lg md:text-xl max-w-2xl mb-12"
+                className="text-gray-300 text-lg md:text-xl max-w-3xl mx-auto mb-12 leading-relaxed text-balance"
             >
-                Strategic Content, Community Activation, and Global Expansion for Next-Gen Protocols.
+                Strategic Content, Community Activation, and Global Expansion for <span className="text-white font-semibold">Next-Gen Protocols</span>.
             </motion.p>
 
             {/* Interactive Power Button CTA */}

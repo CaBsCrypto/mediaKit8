@@ -5,7 +5,7 @@ import { Mail, Send } from "lucide-react";
 
 export default function FooterCTA() {
     return (
-        <footer className="relative py-32 px-4 flex flex-col items-center justify-center text-center overflow-hidden">
+        <footer id="contact" className="relative py-32 px-4 flex flex-col items-center justify-center text-center overflow-hidden">
             {/* Background Radiance */}
             <div className="absolute inset-0 bg-gradient-to-t from-neon-blue/20 to-transparent pointer-events-none" />
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-neon-blue/20 blur-[120px] pointer-events-none" />
@@ -16,7 +16,7 @@ export default function FooterCTA() {
                 viewport={{ once: true }}
                 className="text-4xl md:text-6xl font-bold mb-8 relative z-10"
             >
-                READY TO <span className="text-neon-blue">JACK IN?</span>
+                READY TO <span className="text-neon-blue">DEPLOY?</span>
             </motion.h2>
 
             <motion.p
@@ -60,7 +60,7 @@ export default function FooterCTA() {
             </div>
 
             <div className="mt-8 text-gray-800 text-xs relative z-10">
-                © 2026 SYSTEM. ALL RIGHTS RESERVED.
+                © 2026 UmBrA. ALL RIGHTS RESERVED.
             </div>
         </footer>
     );

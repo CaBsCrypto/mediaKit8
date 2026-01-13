@@ -1,6 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { Play } from "lucide-react";
 
 const videos = [
@@ -13,8 +14,10 @@ const videos = [
 ];
 
 export default function ContentGallery() {
+    const [selectedVideo, setSelectedVideo] = useState<typeof videos[0] | null>(null);
+
     return (
-        <section className="py-20 px-4">
+        <section id="gallery" className="py-20 px-4 scroll-mt-20">
             <div className="max-w-7xl mx-auto">
                 <h2 className="text-4xl font-bold mb-12 text-center text-white">
                     <span className="border-b-4 border-neon-blue pb-2 inline-block">SELECTED WORKS</span>
@@ -28,7 +31,8 @@ export default function ContentGallery() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.1 }}
-                            className="group relative aspect-video bg-gray-900 rounded-lg overflow-hidden border border-white/10"
+                            onClick={() => setSelectedVideo(video)}
+                            className="group relative aspect-video bg-gray-900 rounded-lg overflow-hidden border border-white/10 cursor-pointer"
                         >
                             {/* Placeholder Gradient if no image */}
                             <div className="absolute inset-0 bg-gradient-to-br from-gray-800 to-black group-hover:scale-110 transition-transform duration-500" />
@@ -55,6 +59,42 @@ export default function ContentGallery() {
                     ))}
                 </div>
             </div>
+
+            {/* Lightbox / Video Modal */}
+            <AnimatePresence>
+                {selectedVideo && (
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        onClick={() => setSelectedVideo(null)}
+                        className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-md p-4"
+                    >
+                        <motion.div
+                            initial={{ scale: 0.9, opacity: 0 }}
+                            animate={{ scale: 1, opacity: 1 }}
+                            exit={{ scale: 0.9, opacity: 0 }}
+                            onClick={(e) => e.stopPropagation()}
+                            className="relative w-full max-w-5xl aspect-video bg-black border border-neon-blue/50 rounded-xl overflow-hidden shadow-[0_0_50px_rgba(0,243,255,0.3)]"
+                        >
+                            {/* Close Button */}
+                            <button
+                                onClick={() => setSelectedVideo(null)}
+                                className="absolute top-4 right-4 z-50 p-2 bg-black/50 text-white hover:text-neon-blue rounded-full border border-white/20 transition-colors"
+                            >
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+                            </button>
+
+                            {/* Placeholder Video Content (Using iframe or image for now) */}
+                            <div className="w-full h-full flex items-center justify-center bg-gray-900">
+                                <Play className="w-20 h-20 text-neon-blue opacity-50 mb-4 animate-pulse" />
+                                <span className="text-neon-blue font-mono text-xl absolute bottom-10">PLAYING: {selectedVideo.title}</span>
+                                {/* NOTE: In production, substitute this with <iframe src={...} /> or <video src={...} /> */}
+                            </div>
+                        </motion.div>
+                    </motion.div>
+                )}
+            </AnimatePresence>
         </section>
     );
 }

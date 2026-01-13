@@ -9,7 +9,7 @@ const events = [
     {
         year: "PHASE 01",
         title: "Project Analysis",
-        description: "Estudio profundo del proyecto. Analizamos la visión, tecnología y potencial para alinear la estrategia de comunicación.",
+        description: "Deep project analysis. We evaluate vision, technology, and potential to align communication strategy.",
         details: {
             tactics: ["Market Audit & Positioning", "Competitor Reconnaissance", "Narrative Workshop", "Target Audience Profiling"],
             output: "Strategic Blueprint Document",
@@ -19,7 +19,7 @@ const events = [
     {
         year: "PHASE 02",
         title: "Content Synthesis",
-        description: "Creación de contenido de alto impacto. Diseñamos narrativas visuales y piezas clave para captar la atención.",
+        description: "High-impact content creation. Designing visual narratives and key assets to capture attention.",
         details: {
             tactics: ["Video Production (Long/Short)", "Visual Identity System", "Thread Design & Copywriting", "Meme Engineering"],
             output: "High-Fidelity Media Assets",
@@ -29,7 +29,7 @@ const events = [
     {
         year: "PHASE 03",
         title: "Community Uplink",
-        description: "Activación de la comunidad. Invitamos a usuarios a conocer, probar y adoptar la tecnología del proyecto.",
+        description: "Community activation. Onboarding users to know, test, and adopt the project's technology.",
         details: {
             tactics: ["Discord Structure Optimization", "Mod Team Training", "Daily Hype Cycles", "Incentive Alignment"],
             output: "Self-Sustaining Community Core",
@@ -39,7 +39,7 @@ const events = [
     {
         year: "PHASE 04",
         title: "Engagement Protocol",
-        description: "Noches de juegos y recompensas. Un espacio interactivo donde entregamos premios mientras educamos sobre el proyecto en vivo.",
+        description: "Game nights and rewards. An interactive space where we distribute prizes while educating about the project live.",
         details: {
             tactics: ["Hosted Game Nights", "Live AMA Hosting", "Token Gated Events", "Leaderboard Systems"],
             output: "Maximum Retention & DAU Growth",
@@ -52,7 +52,7 @@ export default function StoryTimeline() {
     const [selectedEvent, setSelectedEvent] = useState<typeof events[0] | null>(null);
 
     return (
-        <section className="relative py-20 px-4 max-w-4xl mx-auto">
+        <section id="roadmap" className="relative py-20 px-4 max-w-4xl mx-auto scroll-mt-20">
             <motion.h2
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}

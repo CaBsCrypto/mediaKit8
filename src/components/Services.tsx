@@ -9,7 +9,7 @@ const services = [
     {
         icon: Clapperboard,
         title: "Content Production",
-        description: "Videos de alta calidad, reels y material visual diseñado para captar atención.",
+        description: "High-quality videos, reels, and visual material designed to capture attention.",
         details: {
             deliverables: ["High-End Video Production (4K)", "Viral Shorts & TikToks", "Visual Thread Assets", "Motion Graphics"],
             process: ["Narrative Scripting", "Cinematic Production", "Dynamic Editing", "Deploy & Analytics"],
@@ -19,7 +19,7 @@ const services = [
     {
         icon: Users,
         title: "Community Building",
-        description: "Gestión y crecimiento de Telegram/Discord. Convertimos usuarios en creyentes.",
+        description: "Management and growth of Telegram/Discord. Converting users into believers.",
         details: {
             deliverables: ["Discord/Telegram Architecture", "24/7 Moderation Teams", "Engagement Bots & Games", "Governance Setup"],
             process: ["Audit & Strategy", "Community Onboarding", "Daily Engagement", "Growth Campaigns"],
@@ -29,7 +29,7 @@ const services = [
     {
         icon: Radio,
         title: "Live Events & Gaming",
-        description: "Game Nights y AMAs gamificados para maximizar la retención y diversión.",
+        description: "Game Nights and gamified AMAs to maximize retention and fun.",
         details: {
             deliverables: ["Hosted AMAs (X Spaces)", "Weekly Game Nights", "Tournament Organization", "Live Stream Production"],
             process: ["Event Planning", "Hype Generation", "Live Housting", "Post-Event Rewards"],
@@ -39,7 +39,7 @@ const services = [
     {
         icon: Brain,
         title: "KOL Management",
-        description: "Gestión de campañas con red de influencers para un alcance masivo amplificado.",
+        description: "Campaign management with influencer network for massive amplified reach.",
         details: {
             deliverables: ["Curated KOL List", "Campaign Strategy", "Negotiation & Management", "Performance Tracking"],
             process: ["Target Audience Analysis", "KOL Outreach", "Content Review", "ROI Reporting"],
@@ -49,7 +49,7 @@ const services = [
     {
         icon: UserCheck,
         title: "Brand Ambassador",
-        description: "Representación oficial. La cara visible y constante del proyecto.",
+        description: "Official representation. The visible and consistent face of the project.",
         details: {
             deliverables: ["Official Representation", "Consistent Video Presence", "Review & Analysis Videos", "Crisis Management"],
             process: ["Brand Deep Dive", "Message Alignment", "Regular Content Output", "Feedback Loop"],
@@ -59,7 +59,7 @@ const services = [
     {
         icon: GraduationCap,
         title: "User Onboarding",
-        description: "Tutoriales educativos para guiar a nuevos usuarios en el uso del protocolo.",
+        description: "Educational tutorials to guide new users in using the protocol.",
         details: {
             deliverables: ["Step-by-Step Tutorials", "Documentation Video Guides", "Academy Content", "FAQ Video Series"],
             process: ["UX Audit", "Scripting Simplicity", "Screen Recording", "Voiceover & Edit"],
@@ -69,7 +69,7 @@ const services = [
     {
         icon: MapPin,
         title: "IRL Representation",
-        description: "Presencia física en conferencias y eventos para networking cara a cara.",
+        description: "Physical presence at conferences and events for face-to-face networking.",
         details: {
             deliverables: ["Conference Attendance", "Booth Representation", "Private Networking Dinners", "Live Content Creation"],
             process: ["Event Selection", "Logistics Planning", "On-Ground Networking", "Lead Collection"],
@@ -79,7 +79,7 @@ const services = [
     {
         icon: Globe,
         title: "LATAM Expansion",
-        description: "Adaptación cultural y traducción para dominar el mercado hispano.",
+        description: "Cultural adaptation and translation to dominate the Hispanic market.",
         details: {
             deliverables: ["Spanish Content Localization", "Regional KOL Partnerships", "LATAM Media PR", "Spanish Community Mods"],
             process: ["Market Analysis", "Cultural Adaptation", "Launch Campaign", "Regional Growth"],

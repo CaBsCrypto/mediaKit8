@@ -4,10 +4,10 @@ import { motion, useInView, useSpring, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
 const metrics = [
-    { label: "Total Followers", value: 500000, suffix: "+" }, // EDITAR AQUI
-    { label: "Monthly Views", value: 2500000, suffix: "" }, // EDITAR AQUI
-    { label: "Engagement Rate", value: 12, suffix: "%" }, // EDITAR AQUI
-    { label: "Brand Partners", value: 45, suffix: "+" }, // EDITAR AQUI
+    { label: "Total Network Audience", value: 153000, suffix: "+" },
+    { label: "Monthly Views", value: 350000, suffix: "+" },
+    { label: "Monthly Watch Hours", value: 15000, suffix: "+" },
+    { label: "Network Campaigns", value: 30, suffix: "+" },
 ];
 
 function Counter({ value }: { value: number }) {
@@ -46,7 +46,7 @@ export default function MetricsGrid() {
     return (
         <section className="py-20 px-4">
             <div className="max-w-6xl mx-auto">
-                <h2 className="text-3xl font-mono text-center mb-12 text-gray-500">// DATABANK</h2>
+                <h2 className="text-3xl font-mono text-center mb-12 text-gray-500 hidden">// DATABANK</h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     {metrics.map((metric, index) => (

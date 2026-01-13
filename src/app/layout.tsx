@@ -14,7 +14,7 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Future of Content | Media Kit",
+  title: "UmBrA | Future of Content",
   description: "Digital Futurism Media Kit",
 };
 
