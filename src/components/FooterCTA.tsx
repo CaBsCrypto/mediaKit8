@@ -1,0 +1,53 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Mail, Send } from "lucide-react";
+
+export default function FooterCTA() {
+    return (
+        <footer className="relative py-32 px-4 flex flex-col items-center justify-center text-center overflow-hidden">
+            {/* Background Radiance */}
+            <div className="absolute inset-0 bg-gradient-to-t from-neon-blue/20 to-transparent pointer-events-none" />
+            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-neon-blue/20 blur-[120px] pointer-events-none" />
+
+            <motion.h2
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                className="text-4xl md:text-6xl font-bold mb-8 relative z-10"
+            >
+                READY TO <span className="text-neon-blue">JACK IN?</span>
+            </motion.h2>
+
+            <motion.p
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.2 }}
+                className="text-gray-400 max-w-xl mb-12 text-lg relative z-10"
+            >
+                Let's connect your brand to the network. Elevate your presence with next-gen content strategies.
+            </motion.p>
+
+            <motion.a
+                href="mailto:contact@example.com" // EDITAR AQUI
+                whileHover={{ scale: 1.1, boxShadow: "0 0 50px var(--color-neon-blue)" }}
+                whileTap={{ scale: 0.95 }}
+                className="relative z-10 px-10 py-5 bg-neon-blue text-black font-bold text-xl rounded-full flex items-center gap-3 transition-shadow duration-300 shadow-[0_0_20px_rgba(0,243,255,0.6)]"
+            >
+                <Mail className="w-6 h-6" />
+                START TRANSMISSION
+            </motion.a>
+
+            <div className="mt-20 text-gray-600 text-sm relative z-10 flex gap-8">
+                <a href="#" className="hover:text-neon-blue transition-colors">INSTAGRAM</a>
+                <a href="#" className="hover:text-neon-blue transition-colors">TWITTER</a>
+                <a href="#" className="hover:text-neon-blue transition-colors">LINKEDIN</a>
+            </div>
+
+            <div className="mt-8 text-gray-800 text-xs relative z-10">
+                © 2026 SYSTEM. ALL RIGHTS RESERVED.
+            </div>
+        </footer>
+    );
+}

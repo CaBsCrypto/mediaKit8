@@ -1,0 +1,36 @@
+import type { Metadata } from "next";
+import { Inter, Roboto_Mono } from "next/font/google";
+import "./globals.css";
+import CustomCursor from "@/components/CustomCursor";
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+});
+
+const robotoMono = Roboto_Mono({
+  variable: "--font-roboto-mono",
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  title: "Future of Content | Media Kit",
+  description: "Digital Futurism Media Kit",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className="dark">
+      <body
+        className={`${inter.variable} ${robotoMono.variable} antialiased bg-background text-foreground selection:bg-neon-blue selection:text-black overflow-x-hidden`}
+      >
+        <CustomCursor />
+        {children}
+      </body>
+    </html>
+  );
+}
