@@ -5,6 +5,7 @@ import MetricsGrid from "@/components/MetricsGrid";
 import ContentGallery from "@/components/ContentGallery";
 import Allies from "@/components/Allies";
 import FooterCTA from "@/components/FooterCTA";
+import Services from "@/components/Services";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
 
       <Hero />
       <MetricsGrid />
+      <Services />
       <StoryTimeline />
       <ContentGallery />
       <Allies />

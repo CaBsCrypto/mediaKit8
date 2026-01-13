@@ -29,19 +29,33 @@ export default function FooterCTA() {
                 Let's connect your brand to the network. Elevate your presence with next-gen content strategies.
             </motion.p>
 
-            <motion.a
-                href="mailto:contact@example.com" // EDITAR AQUI
-                whileHover={{ scale: 1.1, boxShadow: "0 0 50px var(--color-neon-blue)" }}
-                whileTap={{ scale: 0.95 }}
-                className="relative z-10 px-10 py-5 bg-neon-blue text-black font-bold text-xl rounded-full flex items-center gap-3 transition-shadow duration-300 shadow-[0_0_20px_rgba(0,243,255,0.6)]"
-            >
-                <Mail className="w-6 h-6" />
-                START TRANSMISSION
-            </motion.a>
+            <div className="flex flex-col md:flex-row gap-6 mt-8 relative z-10 w-full max-w-2xl justify-center px-4">
+                <motion.a
+                    href="mailto:cabscryptocontacto@gmail.com"
+                    whileHover={{ scale: 1.05, boxShadow: "0 0 30px var(--color-neon-blue)" }}
+                    whileTap={{ scale: 0.95 }}
+                    className="flex-1 px-8 py-5 bg-neon-blue text-black font-bold text-xl rounded-full flex items-center justify-center gap-3 transition-shadow duration-300 shadow-[0_0_20px_rgba(0,243,255,0.6)]"
+                >
+                    <Mail className="w-6 h-6" />
+                    EMAIL LINK
+                </motion.a>
+
+                <motion.a
+                    href="https://t.me/CaBsCrypto"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    whileHover={{ scale: 1.05, boxShadow: "0 0 30px #229ED9" }} // Telegram Blue
+                    whileTap={{ scale: 0.95 }}
+                    className="flex-1 px-8 py-5 bg-[#229ED9] text-white font-bold text-xl rounded-full flex items-center justify-center gap-3 transition-shadow duration-300 shadow-[0_0_20px_rgba(34,158,217,0.6)]"
+                >
+                    <Send className="w-6 h-6" />
+                    TELEGRAM UPLINK
+                </motion.a>
+            </div>
 
             <div className="mt-20 text-gray-600 text-sm relative z-10 flex gap-8">
-                <a href="#" className="hover:text-neon-blue transition-colors">INSTAGRAM</a>
-                <a href="#" className="hover:text-neon-blue transition-colors">TWITTER</a>
+                <a href="#" className="hover:text-neon-blue transition-colors">X (TWITTER)</a>
+                <a href="#" className="hover:text-neon-blue transition-colors">YOUTUBE</a>
                 <a href="#" className="hover:text-neon-blue transition-colors">LINKEDIN</a>
             </div>
 

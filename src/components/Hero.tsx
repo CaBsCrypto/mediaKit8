@@ -15,10 +15,10 @@ export default function Hero() {
                 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6 relative group"
             >
                 <span className="relative z-10 bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">
-                    CREATING THE
+                    ACCELERATING
                     <br />
                     <span className="text-neon-blue drop-shadow-[0_0_15px_rgba(0,243,255,0.8)]">
-                        FUTURE OF CONTENT
+                        WEB3 ADOPTION
                     </span>
                 </span>
             </motion.h1>
@@ -29,8 +29,7 @@ export default function Hero() {
                 transition={{ delay: 0.4, duration: 0.8 }}
                 className="text-gray-400 text-lg md:text-xl max-w-2xl mb-12"
             >
-        // EDITAR AQUI: Breve descripción futurista sobre tu misión.
-                Transformando ideas en experiencias digitales inmersivas.
+                Strategic Content, Community Activation, and Global Expansion for Next-Gen Protocols.
             </motion.p>
 
             {/* Interactive Power Button CTA */}
@@ -40,7 +39,7 @@ export default function Hero() {
                 className="group relative px-8 py-4 bg-transparent border-2 border-neon-blue text-neon-blue font-bold rounded-none uppercase tracking-widest overflow-hidden transition-all duration-300 hover:bg-neon-blue hover:text-black"
             >
                 <span className="relative z-10 flex items-center gap-2">
-                    Initialise System <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                    INITIATE PROTOCOL <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </span>
                 <div className="absolute inset-0 bg-neon-blue opacity-0 group-hover:opacity-100 blur-sm transition-opacity duration-300" />
             </motion.button>
